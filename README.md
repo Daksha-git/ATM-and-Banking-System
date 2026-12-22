@@ -91,6 +91,8 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 <img width="1118" height="677" alt="683984788-8e496ad0-bc87-48a1-9ed4-5abd93c25149" src="https://github.com/user-attachments/assets/d0b291d3-5c80-41e2-9586-588326a07108" />
+
+
 # ACTIVITY DIAGRAM:
 
 The Unified Modeling Language includes several subsets of diagrams, including structure diagrams, interaction diagrants, and behavior diagrams. Activity diagrams, along with use case and state machine diagrams, are considered behavior diagrams because they describe what must happen in the system being modeled.
